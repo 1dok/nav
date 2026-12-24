@@ -38,6 +38,7 @@ public/index.html
 找到 <head> 中的标题：
 
 <title>{{SITE_NAME}} - 探索 · 连接 · 成长</title>
+
 2. 确认网站名称配置
 
 {{SITE_NAME}} 是模板变量，不是固定文字。
